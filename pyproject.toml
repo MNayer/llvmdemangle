@@ -1,0 +1,11 @@
+# pyproject.toml
+
+[build-system]
+# XXX: If your project needs other packages to build properly, add them to this list.
+# 正如 GitHub issue 中所说，我们需要在这里声明构建依赖 Cython
+requires = [
+    "setuptools",
+    "wheel",
+    "Cython"
+]
+build-backend = "setuptools.build_meta"
